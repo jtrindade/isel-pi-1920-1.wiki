@@ -3,11 +3,12 @@
 ## Páginas da Unidade Curricular
 
 * [Notícias](Notícias)
-* [Avaliação](Avaliação)
-* [Trabalho Prático](TrabalhoPrático)
-* [Bibliografia](Bibliografia)
+* [Avaliação](https://github.com/isel-leic-pi/PI-1920v-LI51N/wiki/Avalia%C3%A7%C3%A3o)
+* [Trabalho Prático](https://github.com/isel-leic-pi/PI-1920v-LI51N/wiki/TrabalhoPr%C3%A1tico)
+* [Bibliografia](https://github.com/isel-leic-pi/PI-1920v-LI51N/wiki/Bibliografia)
 * Moodle (o acesso a estas páginas requer autenticação com a conta do ISEL)
-  * [Página da [Unidade curricular de PI](https://1920moodle.isel.pt/course/view.php?id=4978) e da turma [LI51D](https://1920moodle.isel.pt/course/view.php?id=5032)
+  * Página da [Unidade curricular de PI](https://1920moodle.isel.pt/course/view.php?id=4978)
+  * Página da [turma LI51D](https://1920moodle.isel.pt/course/view.php?id=5032)
 
 ## Docente
 
